@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Angular Quiz — "Cap & Bubble" logo
+  Concept 4: A graduation cap resting atop a speech bubble containing a question mark.
+  Palette: Sunshine Yellow cap (#FFC21E), Deep Teal bubble (#0B4F6C), White accents.
+  Designed to read clearly from 16px favicon up to large hero sizes.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120"
+     role="img"
+     aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Angular Quiz logo</title>
+  <desc id="logoDesc">A yellow graduation cap sitting on top of a teal speech bubble with a white question mark.</desc>
+
+  <!-- ===== Speech bubble ===== -->
+  <g>
+    <!-- Main rounded bubble body -->
+    <rect x="12" y="38" width="96" height="64" rx="18" ry="18" fill="#0B4F6C"/>
+    <!-- Bubble tail -->
+    <path d="M 44 100 L 36 116 L 60 102 Z" fill="#0B4F6C"/>
+
+    <!-- Question mark -->
+    <!-- Top curve of '?' -->
+    <path d="M 48 62
+             a 12 12 0 1 1 18 10
+             c -4 3 -6 5 -6 10"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="7"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <!-- Dot of '?' -->
+    <circle cx="60" cy="92" r="4.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- ===== Graduation cap ===== -->
+  <g>
+    <!-- Cap mortarboard (diamond plate) -->
+    <path d="M 60 10 L 108 26 L 60 42 L 12 26 Z" fill="#FFC21E"/>
+    <!-- Cap band (under the board) -->
+    <path d="M 32 32 L 32 42 Q 60 54 88 42 L 88 32 L 60 42 Z" fill="#E5A800"/>
+    <!-- Tassel string -->
+    <path d="M 96 29 L 96 50" stroke="#0B4F6C" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Tassel bead -->
+    <circle cx="96" cy="28" r="2.5" fill="#0B4F6C"/>
+    <!-- Tassel fringe -->
+    <path d="M 96 50 L 93 58 M 96 50 L 96 58 M 96 50 L 99 58"
+          stroke="#0B4F6C" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
